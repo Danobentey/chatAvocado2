@@ -1,0 +1,16 @@
+{
+  "name": "chatavocado-monorepo",
+  "version": "1.0.0",
+  "description": "AI Sales Assistant Platform - Monorepo",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && mix phx.server",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && mix deps.get && mix compile",
+    "setup": "cd frontend && npm install",
+    "test": "cd frontend && npm test && cd ../backend && mix test"
+  },
+  "keywords": ["ai", "whatsapp", "phoenix", "sveltekit", "sales-automation"],
+  "author": "Daniel Obentey",
+  "license": "MIT"
+}
